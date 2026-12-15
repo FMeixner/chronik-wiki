@@ -2,7 +2,7 @@
 type: person
 title: Bormund
 aliases: []
-status: lebendig; Hauptmann der Wache in Herathis
+status: lebendig; Hauptmann der Wache — führt Herathis seit dem Ende der Magistraten (Session 130)
 kurz: Ermittlungshauptmann der Mordserie — kam Carans langen Messern mit harten Verhören auf die Schliche; riegelt das Rathaus ab.
 ---
 # Bormund
@@ -18,3 +18,4 @@ kurz: Ermittlungshauptmann der Mordserie — kam Carans langen Messern mit harte
 - Verhör (Session 81): „Bormund glaubt ihnen nicht, ohne dass sie handfeste Beweise vorlegen. Obwohl sie \“unbescholtene Bürger aufgewiegelt" haben, buchtet er sie nicht ein" — lässt sie versprechen, das Aufwiegeln zu lassen, und bietet zwei Stunden Wachhaus für Beweise; nach der Beweisvorlage (Maske, Umhang, Ring, Brief; „Zwei der anwesenden Wachen atmen zischend ein“): „Bormund sagt, dass er uns gar nichts glaubt.“
 - Ritual-Nacht (Session 84): führt die Stadtgardisten in die [[Die Obsidianhalle|Obsidianhalle]] — „Haaalt, wo willst du denn hin, Lilamützchen?“; sein Bericht: „Oberster Magistrat ein Iosaris Anhänger, Kultisten wollen Herathis dem Gehörnten [sic] Maledista opfern. Ein Dutzend Tote oder mehr. Was für eine Riesenschweinerei.“
 - Kopfgeld und Gnade (Session 84): „Auch wenn ihr nicht hinter der Mordserie und dem verschwinden der Leute steckt. Werdet ihr noch immer in Selenia Gesucht und auf euren Kopf ist ein saftiges Sümmchen [sic] ausgesetzt. Das Gesetz sagt, dass ihr vor den Scharfrichter kommt. Vor allem auf die Burschen Halfred und Dorean ist die Summe gewaltig.“ — „Ihr könnt gehen … Bitte verlasst die Stadt, sucht ein anderen Ort, einen Ort an dem ihr besser wirken könnt als jetzt und hier.“ Kelbas Anwesen durchsucht: „genug beweise … um hinter Gittern zu bringen“; er verspricht, „alle Kultisten auszufragen und noch den letzten Verschwörer ins Licht zu zerren“.
+- Session 130: Laut [[Torben Salzfaust]] gibt es in Herathis keine Magistraten mehr; Bormund, der Hauptmann der Wache, hat die Führung übernommen. Es gilt eine Ausgangssperre.

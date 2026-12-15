@@ -2,7 +2,7 @@
 type: person
 title: Halfred
 aliases: []
-status: lebendig; in Selenia steckbrieflich gesucht — entlassen aus der Feste Altstein (Session 107); nach Busch- und Vogelgestalt wieder Mensch (Session 127); nach Wochen im Gebirge an Bord eines fremden Schiffes Richtung Herathis (Stand Session 129)
+status: lebendig; in Selenia steckbrieflich gesucht — entlassen aus der Feste Altstein (Session 107); nach Busch- und Vogelgestalt wieder Mensch (Session 127); zurück in Herathis (Stand Session 131)
 kurz: Mensch, Jäger und Naturkundiger mit Borkenhand; Feenblatt und nie leeres Wasserfläschchen; im Mondlabyrinth an Duirs Ruhe erinnert.
 ---
 # Halfred
@@ -30,6 +30,7 @@ kurz: Mensch, Jäger und Naturkundiger mit Borkenhand; Feenblatt und nie leeres 
 - Die Brutmütter töten, die die [[Baumriese|Baumriesen]] aussaugen, sobald die Gruppe stark genug ist, „vielleicht wenn wir den nächsten Splitter haben“.
 
 ### Offene Fäden
+- Der Pakt mit [[Lisana]] (Session 131): Laut Taldor gibt es keine Interpretationsfreiheit — Halfred hat keinen zweiten blauen Stein aus der Dunkelheit geholt. Was folgt daraus?
 - Die Verwandlung (Sessions 126–127): erst Busch, dann fliegt er mit „kleinen flügelchen“ durchs Gebirge und wird wieder Mensch. Feenfluch, weil der blaue Stein für [[Lisana]] noch fehlt, oder eigene Magie? Wulfast ist zornig, weil er dafür seinen Wachposten verlassen hat.
 - Die Bürde aus dem Kristall im Seenland: Er soll „sein Geheimnis“ hüten, denn „sie werden kommen um es an sich zu reißen“ (Session 65).
 - Was hat er in der Ritual-Nacht geopfert, um [[Duir]] zu rufen? Seine Kraft ist seitdem wild und gehorcht nur gerade noch (Session 83).
@@ -74,3 +75,7 @@ Im Gewölbe verwandelt er sich im Sprung in einen Vogel und fliegt über einen A
 ## Session 129: Aus dem Gebirge aufs Meer
 
 Nach Wochen im Gebirge erreicht er mit den anderen die Küste und geht an Bord eines fremden Schiffes, das Kurs auf Herathis nimmt.
+
+## Sessions 130–131: Zurück in Herathis
+
+In Herathis erfährt er von Taldor, dass sein Pakt mit Lisana keine Interpretationsfreiheit lässt: Er hat keinen zweiten blauen Stein aus der Dunkelheit geholt. Taldor würde ihn gern dabehalten, um mehr über die Fee herauszufinden. Auf dem Weg zur Zeltstadt hängt noch ein alter Steckbrief mit seinem Konterfei; dort spricht er mit einer Heilerin über graue untote Wesen.

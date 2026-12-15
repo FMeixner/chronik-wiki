@@ -1,5 +1,5 @@
 {
-  "coverage": "Sessions 01–129 · Stand der Chronik 22.11.2026",
+  "coverage": "Sessions 01–131 · Stand der Chronik 08.12.2026",
   "pages": [
     {
       "path": "index",
@@ -50,7 +50,7 @@
       "path": "Personen/Aikyr",
       "type": "person",
       "title": "Aikyr",
-      "status": "lebendig; um 5 Jahre verjüngt („Das letzte Aufgebot“, Session 89); entlassen aus der Feste Altstein (Session 107); Durchquerung der Blutgrasweite — nach Wochen im Gebirge an Bord eines fremden Schiffes Richtung Herathis (Stand Session 129)",
+      "status": "lebendig; um 5 Jahre verjüngt („Das letzte Aufgebot“, Session 89); entlassen aus der Feste Altstein (Session 107); Durchquerung der Blutgrasweite — zurück in Herathis (Stand Session 131)",
       "kurz": "Varg der Gruppe; Herr der Bestien mit Kriegspeitsche; Handschuh des Glücks und Wassergetränk vom Feenmarkt; durch „Das letzte Aufgebot“ um 5 Jahre verjüngt.",
       "aliases": [
         "Aikir",
@@ -192,7 +192,7 @@
       "path": "Personen/Halfred",
       "type": "person",
       "title": "Halfred",
-      "status": "lebendig; in Selenia steckbrieflich gesucht — entlassen aus der Feste Altstein (Session 107); nach Busch- und Vogelgestalt wieder Mensch (Session 127); nach Wochen im Gebirge an Bord eines fremden Schiffes Richtung Herathis (Stand Session 129)",
+      "status": "lebendig; in Selenia steckbrieflich gesucht — entlassen aus der Feste Altstein (Session 107); nach Busch- und Vogelgestalt wieder Mensch (Session 127); zurück in Herathis (Stand Session 131)",
       "kurz": "Mensch, Jäger und Naturkundiger mit Borkenhand; Feenblatt und nie leeres Wasserfläschchen; im Mondlabyrinth an Duirs Ruhe erinnert.",
       "aliases": [],
       "held": true,
@@ -319,7 +319,7 @@
       "path": "Personen/Paian",
       "type": "person",
       "title": "Paian",
-      "status": "lebendig; um Jahre gealtert; entlassen aus der Feste Altstein (Session 107); nach Wochen im Gebirge an Bord eines fremden Schiffes Richtung Herathis (Stand Session 129)",
+      "status": "lebendig; um Jahre gealtert; entlassen aus der Feste Altstein (Session 107); zurück in Herathis (Stand Session 131)",
       "kurz": "Gunwarpriester; dem Tode nahe in der Höhle im Seenland, von Angrima durch eine Seance gerettet; um Jahre gealtert; Ring-Träger.",
       "aliases": [],
       "held": true,
@@ -369,7 +369,7 @@
       "path": "Personen/Sira",
       "type": "person",
       "title": "Sira",
-      "status": "lebendig; entlassen aus der Feste Altstein (Session 107); nach Wochen im Gebirge an Bord eines fremden Schiffes Richtung Herathis (Stand Session 129)",
+      "status": "lebendig; entlassen aus der Feste Altstein (Session 107); zurück in Herathis; mit dem blauen Kristall zwei Tage bei Taldor Eisenhand (Stand Session 131)",
       "kurz": "Albin-Magierin und Musikerin; Zauber „geh noch nicht“ rettete Paians Seele; Seemannstruhe und Vergangenheits-Schlüssel.",
       "aliases": [],
       "held": true,
@@ -545,7 +545,7 @@
       "path": "Orte/Herathis",
       "type": "ort",
       "title": "Herathis",
-      "status": "bestehend; Aufenthalt der Gruppe 8.–14.10.997 LZ, Abreise per Schiff nach Süden",
+      "status": "bestehend; Aufenthalt der Gruppe 8.–14.10.997 LZ; erneut seit Session 130 (Bormund führt die Stadt, Ausgangssperre, Flüchtlinge aus Midstad)",
       "kurz": "Freie Reichsstadt (60 000) im äußersten Südwesten — Ankunft am 8.10.997 LZ: Mordserie, Magistratswahl, Feenmarkt.",
       "aliases": [
         "Heratis"
@@ -2178,7 +2178,7 @@
       "path": "Personen/Bormund",
       "type": "person",
       "title": "Bormund",
-      "status": "lebendig; Hauptmann der Wache in Herathis",
+      "status": "lebendig; Hauptmann der Wache — führt Herathis seit dem Ende der Magistraten (Session 130)",
       "kurz": "Ermittlungshauptmann der Mordserie — kam Carans langen Messern mit harten Verhören auf die Schliche; riegelt das Rathaus ab.",
       "aliases": [],
       "held": false,
@@ -2414,7 +2414,7 @@
       "path": "Personen/Wulfast",
       "type": "person",
       "title": "Wulfast",
-      "status": "lebendig; neuer Gefährte der Gruppe (seit Session 84); Ordensbruder, Vangara-gläubig; entlassen aus der Feste Altstein — Stab zurückerhalten (Session 107); nach Wochen im Gebirge an Bord eines fremden Schiffes Richtung Herathis (Stand Session 129)",
+      "status": "lebendig; neuer Gefährte der Gruppe (seit Session 84); Ordensbruder, Vangara-gläubig; entlassen aus der Feste Altstein — Stab zurückerhalten (Session 107); zurück in Herathis (Stand Session 131)",
       "kurz": "„Ein Koloss aus Fleisch, Eisen und Schweigen“ — Stab mit silberner Klinge und bläulichem Schein; rettete Aikyr, folgt der Gruppe im Auftrag seines Ordens seit Sarnburg; geboren in Unterwalde als „Robar“ (Session 99).",
       "aliases": [
         "Wulffast",
@@ -3222,6 +3222,18 @@
       "aliases": [
         "Zepter aus dem Sarkophag",
         "Das Zepter"
+      ]
+    },
+    {
+      "path": "Personen/Torben Salzfaust",
+      "type": "person",
+      "held": false,
+      "w": 25,
+      "title": "Torben Salzfaust",
+      "status": "lebendig; Wirt der Taverne „Zum salzigen König“ in Herathis (Session 130)",
+      "kurz": "Freundlicher Wirt im „Salzigen König“, einem zur Taverne umgebauten Schiff — gibt einen Schnaps für eine gute Geschichte und erzählt von Herathis ohne Magistraten.",
+      "aliases": [
+        "Torben"
       ]
     }
   ]

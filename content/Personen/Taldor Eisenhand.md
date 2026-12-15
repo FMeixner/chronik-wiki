@@ -19,3 +19,5 @@ kurz: Zwergenschmied in Herathis — Verwahrer des Schwarzen Schwerts in einer B
 
 - Die Ritual-Nacht (Session 81): erscheint als einer der etwa 20 Helfer „mit seinem Geselle[n]“ — die Gruppe rüstet sich in seiner Schmiede (Klettersachen); zwei Ionnuspriester sind dabei.
 - Die Box hält nicht (Session 81): Dorean spürt das [[Schwarzes Schwert|Schwarze Schwert]] „aus seinem Sarkophag bei eisenhand entfernt“ — wer die Box öffnete, hält die Chronik nicht fest (offen); in der Ritual-Nacht hängt das Schwert an Kelbas Seite (Session 82).
+- Session 131: siebenzöpfiger roter Bart; er schenkt „Vulkanmet“ aus, der „warm durch Mark und Bein“ geht. [[Sira]] spürt „eine seltsame Verbindung“ zu ihm. Sein Geselle Backen habe „wohl ein Bein beim Kampf unter Herathis verloren“.
+- Zu Halfreds Feenpakt mit [[Lisana]]: Es gebe „keine Interpretationsfreiheit“ — „Halfred hat keinen zweiten blauen Stein aus der Dunkelheit geholt“; mit einem Pakt entstehe eine Verbindung zwischen Fee und Paktierer. Er bietet an, [[Halfred]] dazubehalten, um mehr über die Fee herauszufinden, oder den [[Der blaue Kristall|blauen Stein]]. Nach Siras Protest bleibt sie mit dem Stein zwei Tage bei ihm.

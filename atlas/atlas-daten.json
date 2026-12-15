@@ -587,9 +587,9 @@
  "routes": [
   {
    "id": "r1",
-   "label": "Der Weg der Gruppe (Sessions 01–128)",
+   "label": "Der Weg der Gruppe (Sessions 01–131)",
    "color": "#7fd1c7",
-   "statusIndex": 66,
+   "statusIndex": 67,
    "waypoints": [
     {
      "markerId": "unterwalde",
@@ -865,6 +865,11 @@
     {
      "markerId": "kaverne-stele",
      "caption": "S 128 · Die Stele"
+    },
+    {
+     "markerId": "heratis",
+     "caption": "S 130 · Zurück in Herathis",
+     "portal": true
     }
    ]
   }
