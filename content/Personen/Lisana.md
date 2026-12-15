@@ -17,3 +17,4 @@ kurz: Fee, Hüterin des Feenwaldes; gab Halfred das Eichenblatt — gegen ein St
 - Fragt: „Habt ihr noch was, was ich euch gegeben habe?“ — und kündigt an: „heute is die letzte Nacht, in der ich euch bei eurer Suche helfen kann.“
 - Ihr letzter Auftrag: die Prophezeiung von den [[Die Roten Spuren|Roten Spuren]] und dem blauen Stein (Session 40, wörtlich dort zitiert).
 - Beim Abschied „ein oranges glimmen in ihren augen, wie eine kohle die noch einmal aufflammt bevor sie erlischt“ (Session 40).
+- Session 131: [[Taldor Eisenhand]] zu Halfreds Pakt: keine Interpretationsfreiheit; Halfred hat keinen zweiten blauen Stein aus der Dunkelheit geholt. Taldor will mehr über die Fee herausfinden.

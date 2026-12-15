@@ -2,7 +2,7 @@
 type: ort
 title: Herathis
 aliases: [Heratis]
-status: bestehend; Aufenthalt der Gruppe 8.–14.10.997 LZ, Abreise per Schiff nach Süden
+status: bestehend; Aufenthalt der Gruppe 8.–14.10.997 LZ; erneut seit Session 130 (Bormund führt die Stadt, Ausgangssperre, Flüchtlinge aus Midstad)
 kurz: Freie Reichsstadt (60 000) im äußersten Südwesten — Ankunft am 8.10.997 LZ: Mordserie, Magistratswahl, Feenmarkt.
 ---
 # Herathis
@@ -46,3 +46,4 @@ kurz: Freie Reichsstadt (60 000) im äußersten Südwesten — Ankunft am 8.10.9
 - Nach der Nacht (Session 84): Hauptmann [[Bormund]] verhaftet die Kultisten („Lilamützchen“); sein Bericht: „Oberster Magistrat ein Iosaris Anhänger“; die Gruppe stecke nicht hinter Mordserie und Verschwinden — bleibe aber in Selenia gesucht („vor allem auf die Burschen Halfred und Dorean ist die Summe gewaltig“); Gnade: „Ihr könnt gehen. … Bitte verlasst die Stadt, sucht ein anderen Ort“.
 - Abreise (Sessions 84–86): Im Verwinkelten Wachposten wird auf [[Dorean]] getrunken („Bis nur noch wir vier in der Mitte der Halle stehen“ — die Gruppe ist nur noch zu viert); Aikyrs Nacht in der [[Die Goldene Suppenküche|Goldenen Suppenküche]] bringt [[Wulfast]] in die Gruppe; die Gruppe kauft eine Überfahrt nach Süden (Kapitän Tetsulan, 2. Maat Malarai; → [[Maravas Tochter]]).
 - Offene Fragen (Sessions 77–86): Wer entfernte das Schwarze Schwert aus [[Taldor Eisenhand]]s Box (Session 81)? Sind die Feenmarkt-Verschollenen tot oder woanders — und hängen die Verzerrungen mit der Ritual-Nacht zusammen? Wer führt den Kult nach Kelbas Tod weiter („Die Führung des Zirkels“, „Noch sind nicht alle Teile von Herathis unter unserem Einfluss“, Session 79)? Was wird aus Selenius' neuer Flotte?
+- Rückkehr (Sessions 130–131): Banner „mit silberner Kraken auf blauem Grund“, vor der Stadt eine schiefe Zeltstadt mit Flüchtlingen aus [[Midstad]], viele Wachen auf den Mauern. Es gibt keine Magistraten mehr; [[Bormund]] führt die Stadt, es gilt eine Ausgangssperre (Wirt [[Torben Salzfaust]], Taverne „Zum salzigen König“, ein umgebautes Schiff). Im Verwinkelten Wachposten empfängt [[Dara]] die Gruppe, [[Witti Sohn des Vollus|Witti]] zieht die Augen zusammen. Tjarkas Suppenküche versorgt die Zeltstadt. Ein alter, zerfledderter Steckbrief mit Halfreds Konterfei hängt noch.

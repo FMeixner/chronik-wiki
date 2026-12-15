@@ -2,7 +2,7 @@
 type: person
 title: Sira
 aliases: []
-status: lebendig; entlassen aus der Feste Altstein (Session 107); nach Wochen im Gebirge an Bord eines fremden Schiffes Richtung Herathis (Stand Session 129)
+status: lebendig; entlassen aus der Feste Altstein (Session 107); zurück in Herathis; mit dem blauen Kristall zwei Tage bei Taldor Eisenhand (Stand Session 131)
 kurz: Albin-Magierin und Musikerin; Zauber „geh noch nicht“ rettete Paians Seele; Seemannstruhe und Vergangenheits-Schlüssel.
 ---
 # Sira
@@ -27,11 +27,13 @@ kurz: Albin-Magierin und Musikerin; Zauber „geh noch nicht“ rettete Paians S
 - Aus Isafest: zwei Schriftrollen, Heil- und Stärkungstränke; vom [[Der Ertrunkene Mond|Ertrunkenen Mond]] ein Trank.
 
 ### Ziele
+- Ein bunter Wagen mit zwei Pferden (Session 130).
 - Mit dem blauen Kristall „ihr Lied weben“ (Session 128).
 - Den Ort ihrer Visionen verstehen: die Stele mit dem Finsteren in der Kaverne, vielleicht weit im Norden.
 - Zurück zu den [[Die Roten Spuren|Roten Spuren]] im Norden, statt nach Nordwesten weiterzuziehen. Die Gruppe hat sich in der Blutgrasweite gegen sie entschieden.
 
 ### Offene Fäden
+- Die „seltsame Verbindung“ zu [[Taldor Eisenhand]] (Session 131).
 - Die Stele ist gefunden (Session 128). Wer waren die singenden Schatten, und was hat das Tentakelwesen mit ihr zu tun?
 - Ihre Eltern: ein Elfenmann und eine Elfenfrau, deren Bilder sie in den Frieden locken wollten — „krampfhaft drängt sich das Lächeln ihrer Eltern auf“. Wer drängte ihr die Bilder auf?
 - „Das Licht, dass dich einst erfüllte, schwindet bald.“ Die Warnung des dreiäugigen Wesens (Session 125), das sie „Fremde aus einer anderen Zeit“ nennt.
@@ -78,3 +80,7 @@ Im Gewölbe unter den Zwillingsgipfeln wollen die Blutsteine ihr Blut nicht anne
 ## Session 129: Aus dem Gebirge aufs Meer
 
 Noch gerädert lässt sie Paian ihren Stein untersuchen; er ist an sie gebunden und lässt sie die Gefühle anderer spüren und verstärken. Nach Wochen im Gebirge spielt sie vor einem fremden Schiff ein Lied mit dem Stein, doch das Misstrauen der Besatzung wächst, und ein Bolzen löst sich.
+
+## Sessions 130–131: Zurück in Herathis
+
+In Herathis wünscht sie sich einen bunten Wagen mit zwei Pferden. Bei Taldor Eisenhand spürt sie eine seltsame Verbindung zu dem Zwerg. Als er den blauen Stein dabehalten will, protestiert sie und bleibt stattdessen selbst mit dem Stein zwei Tage bei ihm.

@@ -2,7 +2,7 @@
 type: person
 title: Wulfast
 aliases: [Wulffast, Robar]
-status: lebendig; neuer Gefährte der Gruppe (seit Session 84); Ordensbruder, Vangara-gläubig; entlassen aus der Feste Altstein — Stab zurückerhalten (Session 107); nach Wochen im Gebirge an Bord eines fremden Schiffes Richtung Herathis (Stand Session 129)
+status: lebendig; neuer Gefährte der Gruppe (seit Session 84); Ordensbruder, Vangara-gläubig; entlassen aus der Feste Altstein — Stab zurückerhalten (Session 107); zurück in Herathis (Stand Session 131)
 kurz: „Ein Koloss aus Fleisch, Eisen und Schweigen“ — Stab mit silberner Klinge und bläulichem Schein; rettete Aikyr, folgt der Gruppe im Auftrag seines Ordens seit Sarnburg; geboren in Unterwalde als „Robar“ (Session 99).
 ---
 # Wulfast
@@ -58,3 +58,7 @@ Im Gewölbe stürzt er in einen Abgrund, hält sich nach vier Metern an der Wand
 ## Session 129: Aus dem Gebirge aufs Meer
 
 Mit Paian untersucht er das Zepter: ein uraltes Artefakt mit eigenem Fokuspool, gespeist aus Lebensenergie, mit beiden verbunden. Nach Wochen im Gebirge geht er mit den anderen an Bord eines fremden Schiffes nach Herathis.
+
+## Sessions 130–131: Zurück in Herathis
+
+In Herathis geht er mit in die Zeltstadt der Flüchtlinge und mischt sich unters Volk.

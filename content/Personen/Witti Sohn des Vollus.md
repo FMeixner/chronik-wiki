@@ -25,3 +25,4 @@ kurz: Mürrischer Wirt des Verwinkelten Wachpostens in Herathis; eigentlich Kont
 - Kandidaten (Session 77): „Der Einzige der ihm einfiele wäre Waslow der alchemist. oder Zingrim, Sohn des Zoltex“ (→ [[Waslow]], [[Zingrim Sohn des Zoltex]]); Zingrims Botschaft zurück: „dass er mit ihm quit ist“ (Session 78).
 - Kult-Historie (Session 80): „Er erzählt uns, dass vor einigen hundert jahren bereits ein Ritual im schimmernden Refugium stattgefunden hat, was vereitelt wurde.“ — und verspricht: „dass er uns jeden heut abend vorbeischickt den er überreden kann und der kräftig ist.“
 - In der Ritual-Nacht (Sessions 82/83): kommt „mit 3 Axtschwingenden Vargen aus einem Tunnel“; er kämpft — „wie er einem Skorpion das Bein abschlägt“.
+- Session 130: „Als Witti uns sieht, zieht er die Augen zusammen.“

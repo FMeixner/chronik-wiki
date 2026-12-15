@@ -2,7 +2,7 @@
 type: person
 title: Paian
 aliases: []
-status: lebendig; um Jahre gealtert; entlassen aus der Feste Altstein (Session 107); nach Wochen im Gebirge an Bord eines fremden Schiffes Richtung Herathis (Stand Session 129)
+status: lebendig; um Jahre gealtert; entlassen aus der Feste Altstein (Session 107); zurück in Herathis (Stand Session 131)
 kurz: Gunwarpriester; dem Tode nahe in der Höhle im Seenland, von Angrima durch eine Seance gerettet; um Jahre gealtert; Ring-Träger.
 ---
 # Paian
@@ -80,3 +80,7 @@ Im Gewölbe beschwört er den Geisterwal, „den Fährmann der Tiefe“, und lä
 ## Session 129: Aus dem Gebirge aufs Meer
 
 Er untersucht Siras Stein und mit Wulfast das Zepter, das auch ihn mit Enge in der Brust bindet. Nach Wochen im Gebirge ruft er an der Küste den Fährmann der Tiefe, der die Gruppe zu einem Schiff unter blauer Flagge trägt.
+
+## Sessions 130–131: Zurück in Herathis
+
+Zurück in Herathis besorgt er sich einen „Herather Boten“, hört bei Taldor, was der über Halfreds Feenpakt weiß, und hilft in Tjarkas Suppenküche bei den Flüchtlingen. Eine Heilerin erzählt ihm von grauen untoten Wesen mit langen Gliedern.

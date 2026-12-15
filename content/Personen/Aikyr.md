@@ -2,7 +2,7 @@
 type: person
 title: Aikyr
 aliases: [Aikir, Aykir]
-status: lebendig; um 5 Jahre verjüngt („Das letzte Aufgebot“, Session 89); entlassen aus der Feste Altstein (Session 107); Durchquerung der Blutgrasweite — nach Wochen im Gebirge an Bord eines fremden Schiffes Richtung Herathis (Stand Session 129)
+status: lebendig; um 5 Jahre verjüngt („Das letzte Aufgebot“, Session 89); entlassen aus der Feste Altstein (Session 107); Durchquerung der Blutgrasweite — zurück in Herathis (Stand Session 131)
 kurz: Varg der Gruppe; Herr der Bestien mit Kriegspeitsche; Handschuh des Glücks und Wassergetränk vom Feenmarkt; durch „Das letzte Aufgebot“ um 5 Jahre verjüngt.
 ---
 # Aikyr
@@ -26,6 +26,7 @@ kurz: Varg der Gruppe; Herr der Bestien mit Kriegspeitsche; Handschuh des Glück
 - Esel [[Donnerhuf]]. Die Stute [[Sommertochter]] fiel in der Blutgrasweite (Session 114).
 
 ### Ziele
+- Auf den [[Der Feenmarkt|Feenmarkt]], um einen Führer durch die Feenwelt oder ein Gefährt zu ertauschen (Session 130).
 - Seine Schwester [[Rheva]] aus dem [[Der Kerker (unbekannter Ort)|Kerker]] retten.
 - Mit [[Paian]] nach Lamera reisen und den [[Der Joka-Baum|Joka-Baum]] niederbrennen, „wenn alles vorbei ist“ (Session 73).
 - Sein vargisches Erbe ergründen: aus welcher Vaigarsippe er stammt (Sessions 97, 102).
@@ -73,3 +74,7 @@ Im Gewölbe kämpft er gegen die gekrümmten Leiber, „teilt aus und steckt auc
 ## Session 129: Aus dem Gebirge aufs Meer
 
 Er erwacht als einer der Ersten. Nach Wochen im Gebirge erreicht er mit den anderen die Küste, wo sie ein Admiral widerwillig an Bord nimmt, Kurs Herathis.
+
+## Sessions 130–131: Zurück in Herathis
+
+In Herathis will er auf den Feenmarkt, um einen Führer durch die Feenwelt oder ein Gefährt zu ertauschen. In der Zeltstadt nimmt ihn das Schicksal einer Frau aus Midstad mit, die immer wieder nach ihrem Mann Berwin fragt.
